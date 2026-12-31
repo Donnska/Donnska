@@ -31,5 +31,5 @@ Building local-first AI workflows, open-data civic platforms, and lightweight we
 - **Portfolio:** [portofolio.faridramadhony.workers.dev](https://portofolio.faridramadhony.workers.dev)
 - **Google Scholar:** [68zDSAoAAAAJ](https://scholar.google.com/citations?user=68zDSAoAAAAJ) (13 verified works · cited by Setkab RI, 2023)
 - **ORCID:** [0009-0008-7794-7530](https://orcid.org/0009-0008-7794-7530)
-- **LinkedIn:** [linkedin.com/in/farid-ramadhony-43ab31307](https://www.linkedin.com/in/farid-ramadhony-43ab31307)
+- **LinkedIn:** [linkedin.com/in/farid-ramadhony-43ab31307](https://www.linkedin.com/in/faridramadhony)
 - **Email:** faridramadhony@gmail.com
