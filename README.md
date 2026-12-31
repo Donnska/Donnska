@@ -1,4 +1,4 @@
-# Farid Ramadhony, S.Sos., LL.M.
+# Farid Ramadhony
 
 **Public Policy & AI Governance Researcher | Applied AI & Civic Tech Builder**  
 Lecturer in International Relations · Bekasi, Indonesia
